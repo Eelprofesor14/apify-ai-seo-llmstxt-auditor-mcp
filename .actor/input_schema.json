@@ -1,0 +1,16 @@
+{
+  "title": "AI-SEO & llms.txt Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs to Audit",
+      "type": "array",
+      "editor": "stringList",
+      "minItems": 1
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

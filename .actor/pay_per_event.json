@@ -1,0 +1,14 @@
+{
+  "events": {
+    "actor-start": {
+      "eventTitle": "Actor Start",
+      "eventDescription": "Flat initialization charge per run.",
+      "eventPriceUsd": 5e-05
+    },
+    "site-audited": {
+      "eventTitle": "Website AI-SEO Audit Completed",
+      "eventDescription": "Charged once per audited website pushed to dataset.",
+      "eventPriceUsd": 0.01
+    }
+  }
+}
