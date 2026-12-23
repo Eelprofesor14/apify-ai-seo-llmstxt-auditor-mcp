@@ -1,0 +1,16 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "AI-SEO & llms.txt Audit Output",
+  "properties": {
+    "audits": {
+      "type": "string",
+      "title": "AI-SEO & GEO Audit Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Audit Summary (JSON for MCP Agents)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY"
+    }
+  }
+}

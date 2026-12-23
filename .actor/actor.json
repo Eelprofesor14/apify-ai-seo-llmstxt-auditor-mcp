@@ -1,7 +1,7 @@
 {
   "actorSpecification": 1,
   "name": "ai-seo-llmstxt-schema-auditor",
-  "title": "AI Search (GEO), llms.txt, JSON-LD & Technical SEO Auditor (MCP)",
+  "title": "AI Search (GEO), llms.txt & Technical SEO Auditor (MCP)",
   "description": "Fast HTTP-only AI Search (GEO) & Technical SEO auditor. Checks GPTBot/ClaudeBot/PerplexityBot robots.txt permissions, llms.txt, agent-manifest.json, Schema.org JSON-LD, OpenGraph, and security headers with a 0-100 score.",
   "version": "1.0",
   "buildTag": "latest",
@@ -9,5 +9,6 @@
   "minMemoryMbytes": 256,
   "maxMemoryMbytes": 512,
   "input": "./input_schema.json",
+  "output": "./output_schema.json",
   "dockerfile": "../Dockerfile"
 }

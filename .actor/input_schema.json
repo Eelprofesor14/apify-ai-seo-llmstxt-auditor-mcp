@@ -1,16 +1,17 @@
 {
   "title": "AI-SEO & llms.txt Auditor Input",
+  "description": "Audit company websites for AI Search (GEO), GPTBot/ClaudeBot robots.txt rules, /llms.txt discovery, Schema.org JSON-LD structured data, and technical SEO readiness.",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
     "urls": {
       "title": "Website URLs to Audit",
+      "description": "List of website URLs or domains to audit (e.g. https://apify.com).",
       "type": "array",
       "editor": "stringList",
+      "prefill": ["https://docs.python.org/3/", "https://apify.com/"],
       "minItems": 1
     }
   },
-  "required": [
-    "urls"
-  ]
+  "required": ["urls"]
 }
