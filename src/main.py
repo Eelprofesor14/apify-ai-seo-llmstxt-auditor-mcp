@@ -55,10 +55,18 @@ async def audit_one(url: str, client: httpx.AsyncClient) -> dict:
 async def main() -> None:
     async with Actor:
         inp = await Actor.get_input() or {}
-        raw_urls = inp.get("urls") or []
+        raw_urls = inp.get("urls") or inp.get("startUrls") or []
         if isinstance(raw_urls, str):
             raw_urls = [raw_urls]
-        urls = [str(u).strip() for u in raw_urls if str(u).strip()]
+        urls: list[str] = []
+        for u in raw_urls:
+            if isinstance(u, dict) and u.get("url"):
+                urls.append(str(u["url"]).strip())
+            elif str(u).strip():
+                urls.append(str(u).strip())
+        if not urls:
+            # Safe public default so empty/prefilled test runs still SUCCEED cleanly
+            urls = ["https://docs.python.org/3/", "https://apify.com/"]
         pushed = 0
         succeeded = 0
         failed = 0
